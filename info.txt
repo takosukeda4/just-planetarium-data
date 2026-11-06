@@ -1,0 +1,34 @@
+#qr	qr.png	1024	6	6	170	24
+#items
+静岡科学館る・く・る	【12/27，1/17】テーブルサイエンス「体験しよう！さっかくの世界」	2026-12-27	https://www.rukuru.jp/news_topics/news.php?id=117	0	event	2027-01-17		2026-12-27
+つくばエキスポセンター	1/31(日)開催 ジュニアサイエンス講座「トポロジーってなに？マジックボールをつくろう」1/4(月) 12:00申込開	2027-01-04	https://www.expocenter.or.jp/topics/detail/id=5540	1	event	2027-01-31		2026-11-29
+盛岡市子ども科学館	冬休み実験工作教室「ゴムゴムピンボール」	2027-01-05	https://kodomokagakukan.com/topics/%e5%86%ac%e4%bc%91%e3%81%bf%e5%ae%9f%e9%a8%93%e5%b7%a5%e4%bd%9c%e6%95%99%e5%ae%a4%e3%80%8c%e3%82%b4%e3%83%a0%e3%82%b4%e3%83%a0%e3%83%94%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%ab%e3%80%8d/	2	event	2027-01-07		2026-11-29
+相模原市立博物館	上の宇宙クインテット プラネタリウムコンサート（2027年1月9日）	2027-01-09	https://sagamiharacitymuseum.jp/blog/2026/12/03/%e4%b8%ad%e5%9e%a3%e5%93%b2%e4%b9%9f-%e3%82%aa%e3%83%bc%e3%83%ad%e3%83%a9%e4%b8%8a%e6%98%a0%e3%83%88%e3%83%bc%e3%82%af%e3%83%a9%e3%82%a4%e3%83%96%e3%80%8c%e7%a5%9d%e7%a6%8f%e3%81%ae%e3%82%aa%e3%83%bc/	-1	event	2027-01-09		2026-12-03
+静岡科学館る・く・る	【電話申込受付中】科学教室「かんたん映写機をつくろう！」	2027-01-10	https://www.rukuru.jp/news_topics/news.php?id=206	4	event	2027-01-10		2027-01-10
+盛岡市子ども科学館	令和8年度第44回たのしい科学技術作品展	2027-01-11	https://kodomokagakukan.com/topics/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%e7%ac%ac44%e5%9b%9e%e3%81%9f%e3%81%ae%e3%81%97%e3%81%84%e7%a7%91%e5%ad%a6%e6%8a%80%e8%a1%93%e4%bd%9c%e5%93%81%e5%b1%95/	5	event	2027-01-11		2026-11-26
+静岡科学館る・く・る	【1/11】わくわく科学工作「おもしろスリットアニメ」	2027-01-11	https://www.rukuru.jp/news_topics/news.php?id=170	6	event	2027-01-11		2027-01-11
+つくばエキスポセンター	「宇宙の日」記念行事 全国小・中学生作文絵画コンテスト作品展示会 1/16(土)～2/14(日)	2027-01-16	https://www.expocenter.or.jp/topics/detail/id=5541	7	event	2027-02-14		2026-11-29
+盛岡市子ども科学館	ムラタの先生と学ぶサイエンス教室	2027-01-16	https://kodomokagakukan.com/topics/%e3%83%a0%e3%83%a9%e3%82%bf%e3%81%ae%e5%85%88%e7%94%9f%e3%81%a8%e5%ad%a6%e3%81%b6%e3%82%b5%e3%82%a4%e3%82%a8%e3%83%b3%e3%82%b9%e6%95%99%e5%ae%a4-2/	8	event	2027-01-17		2026-11-29
+仙台市科学館	2027年1月23日(土)｜宮城県泉館山高等学校DXLabワークショップ「立体工作＆立体パズル体験」	2027-01-23	https://www.kagakukan.sendai-c.ed.jp/news/16627/	9	event	2027-01-23		2026-12-18
+仙台市科学館	2027年2月6日(土)｜楽しい化学実験室「葉っぱの色の元を取り出してみよう、何色に光る？」(申込受付中・1/19(火)	2027-02-06	https://www.kagakukan.sendai-c.ed.jp/event_/13952/	10	event	2027-02-06	2027-01-19	2026-12-19
+つくばエキスポセンター	地元中高生によるプラネタリウム解説 2月20日(土)、21日(日)、28日(日)開催	2027-02-20	https://www.expocenter.or.jp/topics/detail/id=5733	11	event	2027-02-28		2026-12-25
+静岡科学館る・く・る	めばえのかがく「とばそう！紙コップロケット」	2027-02-23	https://www.rukuru.jp/news_topics/news.php?id=171	12	event	2027-02-23		2027-02-23
+静岡科学館る・く・る	科学茶房「火星の月の欠片を探して ～MMX 世界初への挑戦～」	2027-03-14	https://www.rukuru.jp/news_topics/news.php?id=212	13	event	2027-03-14		2027-03-14
+国立天文台	研究連携主幹が独断で選んだ2026年注目の国立天文台の研究成果	2026-12-25	https://www.nao.ac.jp/news/blog/2026/20261225-releases.html	14	news			2026-12-25
+国立天文台	宇宙とポケモンの謎に迫る特別企画展『ポケモン天文台』	2026-12-22	https://www.nao.ac.jp/news/events/2026/20260731-pokemon.html	15	news			2026-12-22
+つくばエキスポセンター	博物館学芸員実習生による科学教室・プラネタリウム解説	2026-12-19	https://www.expocenter.or.jp/event/detail/id=5309	16	news			2026-12-19
+国立天文台	チリ大学物理科学および数学部と『天文学および天文機器分野における協力に関する覚書』を締結	2026-12-15	https://www.nao.ac.jp/news/topics/2026/20261215-chile.html	17	news			2026-12-15
+美星天文台	星の学校（2026年度）	2026-12-13	https://www.bao.city.ibara.okayama.jp/?p=4930	18	news			2026-12-13
+国立天文台	宇宙への好奇心を最先端でつなぐ シチズンサイエンスと天文学	2026-12-11	https://www.nao.ac.jp/news/blog/2026/20261211-gc.html	19	news			2026-12-11
+国立天文台	静かな銀河を含む最遠方の銀河群を発見	2026-12-08	https://www.nao.ac.jp/news/science/2026/20261208-subaru.html	20	news			2026-12-08
+浜松科学館	表紙の1枚（vol.35）：特別な日をカタチに「1歳誕生日！親子で初めての工作」	2026-12-03	https://www.mirai-ra.jp/note/blog/45083/	21	news			2026-12-03
+浜松科学館	今月の星空(2026年12月)	2026-12-01	https://www.mirai-ra.jp/note/blog/45236/	22	news			2026-12-01
+つくばエキスポセンター	VRでつくば科学万博会場を飛び回ろう！	2026-11-28	https://www.expocenter.or.jp/event/detail/id=5243	23	news			2026-11-28
+関崎海星館	全国一斉熟睡プラ寝たリウム(2026)	2026-11-27	https://kaiseikan.jp/blog/6476/	24	news			2026-11-27
+#slots
+slots/slot_00.jpg	The Solar System (15620336994).jpg	halfrain	CC BY-SA 2.0	halfrain / CC BY-SA 2.0 / Wikimedia Commons
+slots/slot_01.jpg	みさと天文台天体観測ドーム内.png	紀美野町 みさと天文台	CC BY-SA 3.0	紀美野町 みさと天文台 / CC BY-SA 3.0 / Wikimedia Commons
+slots/slot_02.jpg	NAOJ Mitaka Campus 07.jpg	Kakidai	CC BY-SA 4.0	Kakidai / CC BY-SA 4.0 / Wikimedia Commons
+slots/slot_03.jpg	Yokohama Gate Tower - 01b.jpg	NEO-NEED	CC BY-SA 4.0	NEO-NEED / CC BY-SA 4.0 / Wikimedia Commons
+slots/slot_04.jpg	Osaka Science Museum - 19世紀の磁石 2019-06-22.jpg	ごうだたけし	CC BY-SA 4.0	ごうだたけし / CC BY-SA 4.0 / Wikimedia Commons
+slots/slot_05.jpg	Ueno 20241013 171226.jpg	Ka23 13	CC BY 4.0	Ka23 13 / CC BY 4.0 / Wikimedia Commons
